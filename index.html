@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>namisskaniellie404</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@500&family=Playfair+Display:ital,wght@0,400;1,400&family=Quicksand:wght@300;400&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: #fcfaf8;
+            color: #4a4a4a;
+            font-family: 'Quicksand', sans-serif;
+            overflow: hidden;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 700px;
+            text-align: center;
+            position: relative;
+        }
+
+        .slide {
+            display: none;
+            opacity: 0;
+            transition: opacity 1.5s ease-in-out;
+            padding: 20px;
+        }
+
+        .slide.active {
+            display: block;
+            opacity: 1;
+        }
+
+        h1 {
+            font-family: 'Dancing Script', cursive;
+            font-size: 2.5rem;
+            margin-bottom: 20px;
+            color: #8e7dbe;
+        }
+
+        p {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.2rem;
+            line-height: 1.8;
+            font-style: italic;
+            margin-bottom: 30px;
+        }
+
+        .btn {
+            background: none;
+            border: 1px solid #8e7dbe;
+            padding: 10px 25px;
+            color: #8e7dbe;
+            cursor: pointer;
+            font-family: 'Quicksand', sans-serif;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            transition: all 0.3s ease;
+            border-radius: 20px;
+        }
+
+        .btn:hover {
+            background: #8e7dbe;
+            color: white;
+        }
+
+        /* Flower/Heart Decoration */
+        .decoration {
+            font-size: 2rem;
+            margin-bottom: 10px;
+            display: block;
+        }
+
+        /* Floating Hearts Animation */
+        .heart {
+            position: fixed;
+            color: rgba(142, 125, 190, 0.3);
+            user-select: none;
+            pointer-events: none;
+            z-index: -1;
+            animation: float 6s linear infinite;
+        }
+
+        @keyframes float {
+            0% { transform: translateY(100vh) rotate(0deg); opacity: 1; }
+            100% { transform: translateY(-10vh) rotate(360deg); opacity: 0; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <div id="slide1" class="slide active">
+            <span class="decoration">✧</span>
+            <p>
+                I have no phrase worthy of you, only this trembling attempt, I coded this with earnest intent and a regrettably unreliable memory—believing love will not insist on completeness.
+            </p>
+            <button class="btn" onclick="nextSlide()">Continue</button>
+        </div>
+
+        <div id="slide2" class="slide">
+            <span class="decoration">❦</span>
+            <p>
+                "I carry a reverence for you that borders on disbelief, as though loving you were a privilege I was never meant to earn. I look at my life and still marvel that you stand within it, entirely real. my life feels more like itself because of you. nothing feels excessive; nothing feels lacking. I no longer imagine the days ahead as trials to endure. now, wherever I look and see you, I see home, I see peace, I see the life I've been hoping for. wherever you stand, my journey feels soft and sure. I look ahead now, and all I see is you. you are the root of my being, from which all my joy and strength grow. without you, no joy is full and no moment is whole. you are the keeper of all I value, the fulfillment of all I long for. in you alone is all that my heart seeks and all that my soul desires. so, my beloved Samantha, would you walk with me through all the days granted to us in enduring love and unwavering hope, sure and unafraid?"
+            </p>
+            <h1>Always yours.</h1>
+        </div>
+    </div>
+
+    <script>
+        function nextSlide() {
+            const s1 = document.getElementById('slide1');
+            const s2 = document.getElementById('slide2');
+            
+            s1.style.opacity = '0';
+            setTimeout(() => {
+                s1.classList.remove('active');
+                s2.classList.add('active');
+                setTimeout(() => {
+                    s2.style.opacity = '1';
+                }, 50);
+            }, 1000);
+        }
+
+        // Heart Background Effect
+        function createHeart() {
+            const heart = document.createElement('div');
+            heart.classList.add('heart');
+            heart.innerHTML = '❤';
+            heart.style.left = Math.random() * 100 + 'vw';
+            heart.style.animationDuration = Math.random() * 3 + 3 + 's';
+            heart.style.fontSize = Math.random() * 20 + 10 + 'px';
+            document.body.appendChild(heart);
+
+            setTimeout(() => {
+                heart.remove();
+            }, 6000);
+        }
+
+        setInterval(createHeart, 500);
+    </script>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>namisskaniellie404</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@500&family=Playfair+Display:ital,wght@0,400;1,400&family=Quicksand:wght@300;400&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: #fcfaf8;
+            color: #4a4a4a;
+            font-family: 'Quicksand', sans-serif;
+            overflow: hidden;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 700px;
+            text-align: center;
+            position: relative;
+        }
+
+        .slide {
+            display: none;
+            opacity: 0;
+            transition: opacity 1.5s ease-in-out;
+            padding: 20px;
+        }
+
+        .slide.active {
+            display: block;
+            opacity: 1;
+        }
+
+        h1 {
+            font-family: 'Dancing Script', cursive;
+            font-size: 2.5rem;
+            margin-bottom: 20px;
+            color: #8e7dbe;
+        }
+
+        p {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.2rem;
+            line-height: 1.8;
+            font-style: italic;
+            margin-bottom: 30px;
+        }
+
+        .btn {
+            background: none;
+            border: 1px solid #8e7dbe;
+            padding: 10px 25px;
+            color: #8e7dbe;
+            cursor: pointer;
+            font-family: 'Quicksand', sans-serif;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            transition: all 0.3s ease;
+            border-radius: 20px;
+        }
+
+        .btn:hover {
+            background: #8e7dbe;
+            color: white;
+        }
+
+        /* Flower/Heart Decoration */
+        .decoration {
+            font-size: 2rem;
+            margin-bottom: 10px;
+            display: block;
+        }
+
+        /* Floating Hearts Animation */
+        .heart {
+            position: fixed;
+            color: rgba(142, 125, 190, 0.3);
+            user-select: none;
+            pointer-events: none;
+            z-index: -1;
+            animation: float 6s linear infinite;
+        }
+
+        @keyframes float {
+            0% { transform: translateY(100vh) rotate(0deg); opacity: 1; }
+            100% { transform: translateY(-10vh) rotate(360deg); opacity: 0; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <div id="slide1" class="slide active">
+            <span class="decoration">✧</span>
+            <p>
+                I have no phrase worthy of you, only this trembling attempt, I coded this with earnest intent and a regrettably unreliable memory—believing love will not insist on completeness.
+            </p>
+            <button class="btn" onclick="nextSlide()">Continue</button>
+        </div>
+
+        <div id="slide2" class="slide">
+            <span class="decoration">❦</span>
+            <p>
+                "I carry a reverence for you that borders on disbelief, as though loving you were a privilege I was never meant to earn. I look at my life and still marvel that you stand within it, entirely real. my life feels more like itself because of you. nothing feels excessive; nothing feels lacking. I no longer imagine the days ahead as trials to endure. now, wherever I look and see you, I see home, I see peace, I see the life I've been hoping for. wherever you stand, my journey feels soft and sure. I look ahead now, and all I see is you. you are the root of my being, from which all my joy and strength grow. without you, no joy is full and no moment is whole. you are the keeper of all I value, the fulfillment of all I long for. in you alone is all that my heart seeks and all that my soul desires. so, my beloved Samantha, would you walk with me through all the days granted to us in enduring love and unwavering hope, sure and unafraid?"
+            </p>
+            <h1>Always yours.</h1>
+        </div>
+    </div>
+
+    <script>
+        function nextSlide() {
+            const s1 = document.getElementById('slide1');
+            const s2 = document.getElementById('slide2');
+            
+            s1.style.opacity = '0';
+            setTimeout(() => {
+                s1.classList.remove('active');
+                s2.classList.add('active');
+                setTimeout(() => {
+                    s2.style.opacity = '1';
+                }, 50);
+            }, 1000);
+        }
+
+        // Heart Background Effect
+        function createHeart() {
+            const heart = document.createElement('div');
+            heart.classList.add('heart');
+            heart.innerHTML = '❤';
+            heart.style.left = Math.random() * 100 + 'vw';
+            heart.style.animationDuration = Math.random() * 3 + 3 + 's';
+            heart.style.fontSize = Math.random() * 20 + 10 + 'px';
+            document.body.appendChild(heart);
+
+            setTimeout(() => {
+                heart.remove();
+            }, 6000);
+        }
+
+        setInterval(createHeart, 500);
+    </script>
+</body>
+</html>
+
